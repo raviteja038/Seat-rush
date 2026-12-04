@@ -1,0 +1,6 @@
+# Local Postgres:  docker compose up -d
+services:
+  db:
+    image: postgres:16
+    environment: { POSTGRES_PASSWORD: postgres, POSTGRES_DB: seats }
+    ports: ["5432:5432"]

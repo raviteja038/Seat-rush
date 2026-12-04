@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: seatrush
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: PGSSL
+        value: "true"
+      - key: DATABASE_URL
+        sync: false
