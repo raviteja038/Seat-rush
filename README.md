@@ -4,7 +4,7 @@ Node 18+ / Express / PostgreSQL. Users sign up, browse events with live availabi
 hold (default 120 s), confirm it into a booking with an idempotency key, or cancel. A hold that is not
 confirmed releases itself.
 
-Live app: _<paste [your public URL]>_  ·  Repo: _<paste your GitHub URL>_
+Live app:https://seat-booking-system-0jn4.onrender.com/·  Repo: https://github.com/raviteja038/Seat-rush.git
 
 ## Quick start on your computer (Windows / Mac / Linux)
 
