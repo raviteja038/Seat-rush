@@ -4,7 +4,7 @@ Node 18+ / Express / PostgreSQL. Users sign up, browse events with live availabi
 hold (default 120 s), confirm it into a booking with an idempotency key, or cancel. A hold that is not
 confirmed releases itself.
 
-Live app: _<paste [your public URL](https://seat-booking-system-0jn4.onrender.com/)>_  ·  Repo: _<paste your GitHub URL>_
+Live app: _<paste [your public URL]>_  ·  Repo: _<paste your GitHub URL>_
 
 ## Quick start on your computer (Windows / Mac / Linux)
 
@@ -15,7 +15,7 @@ Live app: _<paste [your public URL](https://seat-booking-system-0jn4.onrender.co
    - **Docker:** run `docker compose up -d` (the default `.env` already matches it).
    - **Installed Postgres:** create a database called `seats` and edit `DATABASE_URL` in `.env`.
 3. In this folder run `npm install` (skip if `node_modules` is already here), then `npm start`.
-4. Open http://localhost:3000, sign up, create an event, hold seats, confirm.
+4. Open [http://localhost:3000](https://seat-booking-system-0jn4.onrender.com/), sign up, create an event, hold seats, confirm.
 
 ## Run it
 
